@@ -1,5 +1,5 @@
-﻿let nextId = 1;
-const users = [];
+﻿let nextId = 2;
+const users = [{ id: 1, name: "Ada Lovelace", email: "ada@example.com" }];
 
 function getAllUsers() {
   return users;
